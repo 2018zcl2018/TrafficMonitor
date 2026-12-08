@@ -1,0 +1,10 @@
+E:/xd/TrafficMonitor/build/CMakeFiles/protocol_tests.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/NightlyMemoryCheck.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/Experimental.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/traffic_protocol.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/RUN_TESTS.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/TrafficMonitor.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/Continuous.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/Nightly.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/ALL_BUILD.dir
+E:/xd/TrafficMonitor/build/CMakeFiles/ZERO_CHECK.dir
